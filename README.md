@@ -49,19 +49,10 @@ class R3dF0x:
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=r3df0x35&show_icons=true&hide_border=true&bg_color=0D0117&title_color=E63946&icon_color=9D4EDD&text_color=E6E6E6&rank_icon=github&locale=pt-br" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=r3df0x35&layout=compact&hide_border=true&bg_color=0D0117&title_color=E63946&text_color=E6E6E6&locale=pt-br" alt="linguagens"/>
-</p>
+### 🔥 Sequência de contribuições
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=r3df0x35&hide_border=true&background=0D0117&ring=E63946&fire=E63946&currStreakLabel=E63946&sideLabels=9D4EDD&dates=A0A0A0&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=3B0B6E&locale=pt_BR" alt="streak"/>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=r3df0x35&bg_color=0D0117&color=E6E6E6&line=E63946&point=9D4EDD&area=true&area_color=3B0B6E&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20recentes" alt="gráfico de atividade"/>
 </p>
 
 ---
