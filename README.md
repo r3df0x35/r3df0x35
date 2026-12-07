@@ -33,7 +33,7 @@ class R3dF0x:
         return "Código que resolve problema de gente de verdade."
 ```
 
-- 💳 Trabalho com **tecnologia e serviços financeiros** na **gipay tech**, apoiando as lojas do **Grupo GIP**
+- 💳 Trabalho com ** tecnologia e serviços financeiros** na **GipayTech**, apoiando as lojas do **Grupo GIP**
 - 🎓 Cursando **ADS na UEMA**
 - 💬 Pode me chamar para falar de: **Python, automação e fintech**
 
